@@ -3,7 +3,7 @@ import React, { Component } from 'react';
 class LegacyBadge extends Component {
   constructor(props) {
     super(props);
-    this.state = { campus: "Magallanes, Makati City" };
+    this.state = { campus: 'Magallanes, Makati City' };
   }
 
   render() {
